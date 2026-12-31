@@ -6,7 +6,7 @@
 
 <img src="android/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" width="120" alt="TeleDrive icon">
 
-# TeleDrive
+# TeleStash
 
 Back up and browse your files using a private Telegram channel as storage.
 
